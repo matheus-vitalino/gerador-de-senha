@@ -5,4 +5,4 @@ Funcionalidades:
 - Incluir caracteres especiais
 - Incluir letras maiusculas
 - Incluir letras minusculas
-- Indicador de força da senha (Fraca, média, forte)
+- Indicador de força da senha (Fraca, média, forte, muito forte)
