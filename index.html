@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de senhas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Gerador de senha</h1>
+
+        <div class="password-box">
+            <input type="text" class="password-input">
+            <button class="generate-button">↻</button>
+        </div>
+
+        <div class="strength-box">
+            <p class="informative-text">Força da senha</p>
+
+            <div class="strength-bar">
+                <div class="strength-fill"></div>
+            </div>
+
+            <span class="strength-text">---</span>
+        </div>
+
+        <div class="range-box">
+            <label for="passlength" class="informative-text">
+                Número de caracteres da senha (<span id="lengthValue">12</span>)
+            </label>
+            <input type="range" id="passlength" min="1" max="32" value="12" class="range-input">
+        </div>
+
+        <div class="checkbox-box">
+            <label class="informative-text">Caracteres utilizados </label>
+
+            <label class="option-item">
+                <input type="checkbox" id="uppercase" checked>
+                Maiúsculas
+            </label>
+
+            <label class="option-item">
+                <input type="checkbox" id="lowercase" checked>
+                Minúsculas
+            </label>
+
+            <label class="option-item">
+                <input type="checkbox" id="numbers">
+                Números
+            </label>
+
+            <label class="option-item">
+                <input type="checkbox" id="symbols">
+                Símbolos
+            </label>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
